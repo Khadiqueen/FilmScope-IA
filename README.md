@@ -1,0 +1,2 @@
+# FilmScope-IA
+application streamlit
